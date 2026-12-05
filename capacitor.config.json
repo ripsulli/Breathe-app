@@ -1,0 +1,11 @@
+{
+  "appId": "com.ripsulli.breathe",
+  "appName": "Breathe",
+  "webDir": "www",
+  "backgroundColor": "#4f86c6",
+  "android": {
+    "backgroundColor": "#4f86c6",
+    "adjustMarginsForEdgeToEdge": "auto",
+    "allowMixedContent": false
+  }
+}
