@@ -4,13 +4,11 @@
   "private": true,
   "description": "Breathe - a simple breathing exercise app (Capacitor Android)",
   "scripts": {
-    "web": "node prepare-web.mjs",
-    "assets": "node generate-assets.mjs",
-    "setup": "npm run web && npx cap add android && npm run assets && npx cap sync android",
-    "sync": "npm run web && npm run assets && npx cap sync android",
-    "build:apk": "npm run sync && cd android && ./gradlew assembleDebug",
+    "web": "node build-web.mjs",
+    "android": "node android-setup.mjs",
+    "build:apk": "node android-setup.mjs && cd android && ./gradlew assembleDebug",
     "open": "npx cap open android",
-    "run:android": "npm run sync && npx cap run android"
+    "run:android": "node android-setup.mjs && npx cap run android"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.0",
